@@ -1,0 +1,13 @@
+package com.campussync.enums;
+
+public enum NotificationType {
+    EVENT_CREATED,
+    EVENT_UPDATED,
+    EVENT_CANCELLED,
+    REGISTRATION_CONFIRMED,
+    REGISTRATION_CANCELLED,
+    REMINDER,
+    ATTENDANCE_CONFIRMED,
+    FEEDBACK_REQUEST,
+    SYSTEM
+}
